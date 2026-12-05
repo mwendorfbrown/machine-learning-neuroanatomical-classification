@@ -1,4 +1,4 @@
-# Neuroanatomical Variation & Language Background Classification
+# Neuroanatomical Variation & Language Background Machine Learning Classification
 
 ## Summary
 * Performed comparative machine-learning classification to assess neuroanatomical variation between participant groups categorised by language background.
