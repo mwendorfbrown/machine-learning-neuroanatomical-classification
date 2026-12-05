@@ -13,7 +13,8 @@
 * **Machine Learning and Data Analysis:** `scikit-learn`, `pandas`, `SciPy`, `matplotlib`, `seaborn` 
 * **Feature Selection & Explainability:** `LASSO`, `Boruta`, `SHAP`
 
-## Repository Contents (Notebooks)
+## Repository Contents 
+* All notebooks have their outputs saved.
 * `Demographic_Analysis.ipynb`: Statistical analysis of the cohort using the OpenNeuro `participants.tsv` file.
 * `Logistic_Regression_Binary.ipynb`: Binary logistic regression analysis and explainability.
 * `Logistic_Regression_Multiclass.ipynb`: Multiclass logistic regression analysis and explainability.
