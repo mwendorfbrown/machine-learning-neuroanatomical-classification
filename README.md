@@ -21,5 +21,6 @@
 * `Random_Forest_Binary.ipynb`: Binary random forest analysis and explainability.
 * `Random_Forest_Multiclass.ipynb`: Multiclass random forest analysis and explainability.
 
-## Data Availability
-Structural neuroimaging data sourced from OpenNeuro at https://openneuro.org/datasets/ds001747/versions/1.1.0.
+## References
+* Gold, C.E. (2018) Exploring the resting state neural activity of monolinguals and late and early bilinguals. Master’s thesis. Brigham Young University. Available at: https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=7671&context=etd (Accessed: 9 December 2026).
+* OpenNeuroDerivatives (no date) ‘ds001747-fmriprep’. GitHub. Available at: https://github.com/OpenNeuroDerivatives/ds001747-fmriprep (Accessed: 9 December 2026).
